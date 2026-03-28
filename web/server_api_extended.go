@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/easyspace-ai/tdx_api"
-	"github.com/easyspace-ai/tdx_api/extend"
-	"github.com/easyspace-ai/tdx_api/protocol"
+	"github.com/easyspace-ai/tdx-api"
+	"github.com/easyspace-ai/tdx-api/extend"
+	"github.com/easyspace-ai/tdx-api/protocol"
 )
 
 // 扩展API接口

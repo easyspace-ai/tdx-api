@@ -2,7 +2,7 @@ package tdx
 
 import (
 	"errors"
-	"github.com/easyspace-ai/tdx_api/protocol"
+	"github.com/easyspace-ai/tdx-api/protocol"
 	_ "github.com/glebarez/go-sqlite"
 	_ "github.com/go-sql-driver/mysql"
 	"github.com/injoyai/base/maps"

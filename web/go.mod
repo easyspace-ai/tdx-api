@@ -2,7 +2,7 @@ module web
 
 go 1.23
 
-require github.com/easyspace-ai/tdx_api v0.0.0
+require github.com/easyspace-ai/tdx-api v0.0.0
 
 require (
 	github.com/dustin/go-humanize v1.0.1 // indirect
@@ -42,4 +42,4 @@ require (
 	xorm.io/xorm v1.3.9 // indirect
 )
 
-replace github.com/easyspace-ai/tdx_api => ../
+replace github.com/easyspace-ai/tdx-api => ../

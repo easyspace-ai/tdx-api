@@ -2,8 +2,8 @@ package main
 
 import (
 	"context"
-	"github.com/easyspace-ai/tdx_api"
-	"github.com/easyspace-ai/tdx_api/extend"
+	"github.com/easyspace-ai/tdx-api"
+	"github.com/easyspace-ai/tdx-api/extend"
 	"github.com/injoyai/logs"
 )
 

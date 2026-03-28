@@ -2,8 +2,8 @@ package extend
 
 import (
 	"context"
-	"github.com/easyspace-ai/tdx_api"
-	"github.com/easyspace-ai/tdx_api/protocol"
+	"github.com/easyspace-ai/tdx-api"
+	"github.com/easyspace-ai/tdx-api/protocol"
 	_ "github.com/glebarez/go-sqlite"
 	"github.com/injoyai/base/chans"
 	"github.com/injoyai/logs"

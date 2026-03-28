@@ -2,7 +2,7 @@ package extend
 
 import (
 	"fmt"
-	"github.com/easyspace-ai/tdx_api/protocol"
+	"github.com/easyspace-ai/tdx-api/protocol"
 	"time"
 )
 

@@ -6,7 +6,7 @@
 [![Docker](https://img.shields.io/badge/Docker-支持-2496ED?style=flat&logo=docker)](https://www.docker.com)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**感谢源作者 [injoyai](https://github.com/easyspace-ai/tdx_api)，请支持原作者！**
+**感谢源作者 [injoyai](https://github.com/easyspace-ai/tdx-api)，请支持原作者！**
 
 ---
 
@@ -126,7 +126,7 @@ curl "http://localhost:8080/health"
 ### Go库使用
 
 ```go
-import "github.com/easyspace-ai/tdx_api"
+import "github.com/easyspace-ai/tdx-api"
 
 // 连接服务器
 c, _ := tdx.DialDefault(tdx.WithDebug(false))
@@ -203,7 +203,7 @@ tdx-api/
 
 | 资源 | 链接 |
 |-----|------|
-| 原项目 | [injoyai/tdx](https://github.com/easyspace-ai/tdx_api) |
+| 原项目 | [injoyai/tdx](https://github.com/easyspace-ai/tdx-api) |
 | API文档 | [API_接口文档.md](API_接口文档.md) |
 | Docker部署 | [DOCKER_DEPLOY.md](DOCKER_DEPLOY.md) |
 | Python示例 | [API_使用示例.py](API_使用示例.py) |

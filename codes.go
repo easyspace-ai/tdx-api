@@ -2,7 +2,7 @@ package tdx
 
 import (
 	"errors"
-	"github.com/easyspace-ai/tdx_api/protocol"
+	"github.com/easyspace-ai/tdx-api/protocol"
 	"github.com/injoyai/conv"
 	"github.com/injoyai/ios/client"
 	"github.com/injoyai/logs"

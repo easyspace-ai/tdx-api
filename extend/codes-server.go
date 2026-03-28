@@ -3,7 +3,7 @@ package extend
 import (
 	"encoding/json"
 	"fmt"
-	"github.com/easyspace-ai/tdx_api"
+	"github.com/easyspace-ai/tdx-api"
 	"github.com/injoyai/conv"
 	"io"
 	"net/http"

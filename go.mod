@@ -1,4 +1,4 @@
-module github.com/easyspace-ai/tdx_api
+module github.com/easyspace-ai/tdx-api
 
 go 1.20
 
